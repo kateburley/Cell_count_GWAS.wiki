@@ -10,7 +10,7 @@ To perform the GWAS of each cell type, assuming we have 12 cell types, we need t
 
 In order to check how many cell types there are, you can check the following file:
 
-```less results/12/cellcounts_columns.txt```
+```bash less results/12/cellcounts_columns.txt```
 
 This takes approximately 2 minutes for sample size of 100 for each cell type, but time will increase quadratically with increasing sample size.
 
