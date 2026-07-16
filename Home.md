@@ -1,12 +1,12 @@
 To perform the GWAS of each cell type, assuming we have 12 cell types, we need to run:
 
-    ./12-gwas_cellcounts.sh 1
-    ./12-gwas_cellcounts.sh 2
-    ./12-gwas_cellcounts.sh 3
-    ./12-gwas_cellcounts.sh 4
-    ./12-gwas_cellcounts.sh 5
-    ./12-gwas_cellcounts.sh 6
-    ./12-gwas_cellcounts.sh 7
+`    ./12-gwas_cellcounts.sh 1`
+    `./12-gwas_cellcounts.sh 2`
+    `./12-gwas_cellcounts.sh 3`
+    `./12-gwas_cellcounts.sh 4`
+    `./12-gwas_cellcounts.sh 5`
+    `./12-gwas_cellcounts.sh 6`
+    `./12-gwas_cellcounts.sh 7`
 
 In order to check how many cell types there are, you can check the following file:
 
