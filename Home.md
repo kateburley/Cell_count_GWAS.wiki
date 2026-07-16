@@ -7,6 +7,11 @@ To perform the GWAS of each cell type, assuming we have 12 cell types, we need t
 `./12-gwas_cellcounts.sh 5`
 `./12-gwas_cellcounts.sh 6`
 `./12-gwas_cellcounts.sh 7`
+`./12-gwas_cellcounts.sh 8`
+`./12-gwas_cellcounts.sh 9`
+`./12-gwas_cellcounts.sh 10`
+`./12-gwas_cellcounts.sh 11`
+`./12-gwas_cellcounts.sh 12`
 
 In order to check how many cell types there are, you can check the following file:
 
@@ -14,12 +19,13 @@ In order to check how many cell types there are, you can check the following fil
 
 This takes approximately 2 minutes for sample size of 100 for each cell type, but time will increase quadratically with increasing sample size.
 
-Now upload the results
+Now upload the results. 
 To check that everything ran successfully, please run:
 
 `./check_upload.sh 12 check`
 
-This should tell you that Section 12 has been successfully completed!. Now please upload the scripts like this:
+This should tell you that Section 12 has been successfully completed!
+Now please upload the scripts like this:
 
 `./check_upload.sh 12 upload`
 
